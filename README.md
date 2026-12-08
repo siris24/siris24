@@ -8,7 +8,7 @@
 
 ## Currently learning
 
-> Final Year CSE Student | Aspiring Software Developer | Python | Java | AI &amp; ML | Building Projects and Learning New Technologies.
+> Final Year CSE Student | Aspiring Software Developer | Python | AI &amp; ML | Building Projects and Learning New Technologies.
 
 **Learning next**
 
